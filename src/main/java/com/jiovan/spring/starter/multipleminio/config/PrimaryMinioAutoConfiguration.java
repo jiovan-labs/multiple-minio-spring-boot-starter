@@ -51,7 +51,7 @@ public class PrimaryMinioAutoConfiguration {
     /**
      * Returns the minio properties bean bound from the configured properties prefix
      *
-     * @return the bound minio properties bean
+     * @return the bound MinIO properties bean
      */
     @Primary
     @Bean(name = MINIO_PROPERTIES)
@@ -64,11 +64,11 @@ public class PrimaryMinioAutoConfiguration {
     /**
      * Returns the {@link io.minio.MinioClient} bean configured from the given minio properties
      *
-     * @param properties the minio properties holding the endpoint and credentials
+     * @param properties the MinIO properties holding the endpoint and credentials
      *
-     * @return the configured minio client
+     * @return the configured MinIO client
      *
-     * @throws java.lang.Exception if the minio client cannot be created
+     * @throws java.lang.Exception if the MinIO client cannot be created
      */
     @Primary
     @Bean(name = MINIO_CLIENT)
