@@ -26,24 +26,24 @@ jiovan:
         primary:
             host: '192.168.0.1'
             port: 9000
-            secure-http: true
+            ssl-enabled: true
             access-key: 'foo1'
             secret-key: 'bar1'
-            bucket-name: 'app1'
+            bucket: 'app1'
         secondary:
             host: '192.168.0.2'
             port: 9000
-            secure-http: true
+            ssl-enabled: true
             access-key: 'foo2'
             secret-key: 'bar2'
-            bucket-name: 'app2'
+            bucket: 'app2'
         tertiary:
             host: '192.168.0.3'
             port: 9000
-            secure-http: true
+            ssl-enabled: true
             access-key: 'foo3'
             secret-key: 'bar3'
-            bucket-name: 'app3'
+            bucket: 'app3'
 ```
 
 > This starter supports 3 `MinioClient` at most. (Three strikes and you're out)
@@ -57,8 +57,8 @@ jiovan:
 ## Document
 
 - Github: https://github.com/jiovan-labs/multiple-minio-spring-boot-starter
-- Minio homepage: https://min.io
-- Minio github: https://github.com/minio/minio
+- MinIO homepage: https://min.io
+- MinIO GitHub: https://github.com/minio/minio
 
 ## Requirement
 
