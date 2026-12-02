@@ -51,6 +51,7 @@
 
         <lombok.version>1.18.46</lombok.version>
         <minio.version>9.0.4</minio.version>
+        <okhttp.version>5.5.1</okhttp.version>
         <plexus-spring-toolkit.version>4.1.0</plexus-spring-toolkit.version>
 
         <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
@@ -105,10 +106,15 @@
                     <artifactId>commons-lang3</artifactId>
                 </exclusion>
                 <exclusion>
-                    <groupId>com.google.errorprone</groupId>
-                    <artifactId>error_prone_annotations</artifactId>
+                    <groupId>com.squareup.okhttp3</groupId>
+                    <artifactId>okhttp</artifactId>
                 </exclusion>
             </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>com.squareup.okhttp3</groupId>
+            <artifactId>okhttp-jvm</artifactId>
+            <version>${okhttp.version}</version>
         </dependency>
         <dependency>
             <groupId>com.jiovan.plexus</groupId>
